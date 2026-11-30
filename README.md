@@ -18,7 +18,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 **BS Software Engineering** — COMSATS University Islamabad (2023–2028)
-- 💼 **Software Engineer Intern** — Niblox Solutions, Rawalpindi (Jul–Aug 2026)
+- 💼 **Software Engineer Intern** — Niblox Solutions, 
 - 🌱 Interested in **AI/ML, RAG chatbots, and DevOps**
 - 💬 Ask me about **Next.js, React Native, Python, and building products end-to-end**
 - 📫 Open to software engineering internships and freelance opportunities — **arslannasir045@gmail.com**
