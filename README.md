@@ -17,9 +17,8 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 **BS Software Engineering** — COMSATS University Islamabad (2023–2028), CGPA 3.1/4.0
+- 🎓 **BS Software Engineering** — COMSATS University Islamabad (2023–2028)
 - 💼 **Software Engineer Intern** — Niblox Solutions, Rawalpindi (Jul–Aug 2026)
-- 🔭 Final-year project: **Kinetix** — an AI-native freelance marketplace
 - 🌱 Interested in **AI/ML, RAG chatbots, and DevOps**
 - 💬 Ask me about **Next.js, React Native, Python, and building products end-to-end**
 - 📫 Open to software engineering internships and freelance opportunities — **arslannasir045@gmail.com**
@@ -104,7 +103,6 @@
 | Project | What it is | Link |
 |---|---|---|
 | 🚗 **Velora Motors** | Immersive car showroom — 100-car catalog, bookings, admin control room, AI sales chat | [Live site](https://velora-motors-delta.vercel.app) |
-| 💼 **Kinetix** | AI-native freelance marketplace — final-year project | In development |
 | 📝 **Niblox Blog Platform** | Full-stack blog platform + React Native app + AI RAG chatbot | Internship project |
 | 🎮 **Roadster Rush** | Arcade browser game — dodge traffic, nitro boost | [Play it](https://roadster-rush-arslannasir8829-s-team.vercel.app) |
 
